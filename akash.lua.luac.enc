@@ -1,0 +1,10 @@
+local wood = {
+	{x = 2679.623779296875, y = -1736.068359375, z = 23.24025535583496},
+	{x = 2698.79052734375, y = -1723.2022705078125, z = 23.338844299316406}
+	
+function bot_wood()
+ 	teleport(wood[1].x, wood[1].y, wood[1].z)
+    gg.sleep(9000)
+    teleport(sequence[2].x, sequence[2].y, sequence[2].z)
+    gg.sleep(2000)
+    bot_wood()
